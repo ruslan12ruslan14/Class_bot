@@ -1,11 +1,11 @@
 import telebot
 import TELEGRAM_TOKEN
-
 from schedule import schedule
 from datetime import datetime, time
 from zoneinfo import ZoneInfo
 
 bot = telebot.TeleBot(TELEGRAM_TOKEN.token)
+
 
 days = [
     "Понеділок",
